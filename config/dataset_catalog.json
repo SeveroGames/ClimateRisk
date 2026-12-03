@@ -1,0 +1,54 @@
+﻿{
+  "project": "ClimateRisk",
+  "version": "1.0.0",
+  "variables_dictionary": [
+    {
+      "code": "temp_mean",
+      "canonical_name": "Temperatura media diaria a 2m",
+      "domain": "Meteorología",
+      "unit_si": "°C",
+      "min_valid": -15.0,
+      "max_valid": 45.0
+    },
+    {
+      "code": "temp_max",
+      "canonical_name": "Temperatura máxima diaria a 2m",
+      "domain": "Meteorología",
+      "unit_si": "°C",
+      "min_valid": -10.0,
+      "max_valid": 50.0
+    },
+    {
+      "code": "temp_min",
+      "canonical_name": "Temperatura mínima diaria a 2m",
+      "domain": "Meteorología",
+      "unit_si": "°C",
+      "min_valid": -20.0,
+      "max_valid": 40.0
+    },
+    {
+      "code": "precip_mm",
+      "canonical_name": "Precipitación acumulada diaria",
+      "domain": "Meteorología",
+      "unit_si": "mm",
+      "min_valid": 0.0,
+      "max_valid": 500.0
+    },
+    {
+      "code": "rel_humidity",
+      "canonical_name": "Humedad relativa media a 2m",
+      "domain": "Meteorología",
+      "unit_si": "%",
+      "min_valid": 0.0,
+      "max_valid": 100.0
+    },
+    {
+      "code": "wind_speed",
+      "canonical_name": "Velocidad del viento a 10m",
+      "domain": "Meteorología",
+      "unit_si": "m/s",
+      "min_valid": 0.0,
+      "max_valid": 60.0
+    }
+  ]
+}
