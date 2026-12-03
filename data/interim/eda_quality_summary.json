@@ -1,0 +1,231 @@
+{
+  "project": "ClimateRisk",
+  "phase": "Fase 6 - EDA y Calidad de Datos",
+  "generated_at_utc": "2026-12-03T21:50:39.784395+00:00",
+  "nasa_power_audit": {
+    "files_count": 15,
+    "total_rows": 142455,
+    "date_min": "2000-01-01",
+    "date_max": "2025-12-31",
+    "duplicate_station_dates": 0,
+    "physical_violations": {
+      "negative_precipitation": 0,
+      "out_of_range_humidity": 0
+    },
+    "variables_stats": {
+      "T2M": {
+        "count": 142455,
+        "completeness_pct": 100.0,
+        "mean": 12.335,
+        "median": 11.42,
+        "std": 3.33,
+        "min": 5.98,
+        "p95": 22.39,
+        "p99": 24.33,
+        "max": 27.52
+      },
+      "T2M_MAX": {
+        "count": 142455,
+        "completeness_pct": 100.0,
+        "mean": 17.791,
+        "median": 16.94,
+        "std": 3.567,
+        "min": 10.15,
+        "p95": 27.57,
+        "p99": 32.36,
+        "max": 36.39
+      },
+      "T2M_MIN": {
+        "count": 142455,
+        "completeness_pct": 100.0,
+        "mean": 8.309,
+        "median": 7.55,
+        "std": 3.434,
+        "min": 0.77,
+        "p95": 17.8,
+        "p99": 19.59,
+        "max": 21.74
+      },
+      "PRECTOTCORR": {
+        "count": 142455,
+        "completeness_pct": 100.0,
+        "mean": 3.983,
+        "median": 2.45,
+        "std": 5.082,
+        "min": 0.0,
+        "p95": 12.74,
+        "p99": 22.26,
+        "max": 251.04
+      },
+      "RH2M": {
+        "count": 142455,
+        "completeness_pct": 100.0,
+        "mean": 83.656,
+        "median": 84.95,
+        "std": 5.915,
+        "min": 43.06,
+        "p95": 90.29,
+        "p99": 92.05,
+        "max": 96.9
+      },
+      "WS10M": {
+        "count": 142455,
+        "completeness_pct": 100.0,
+        "mean": 2.889,
+        "median": 2.51,
+        "std": 1.439,
+        "min": 0.45,
+        "p95": 5.79,
+        "p99": 7.21,
+        "max": 10.57
+      }
+    }
+  },
+  "inamhi_iige_audit": [
+    {
+      "file_name": "IIGE_Registro_Estaciones_2021.csv",
+      "encoding": "latin-1",
+      "separator": ";",
+      "rows": 9,
+      "columns": 16,
+      "column_names": [
+        "No",
+        "Nombre de la Estación",
+        "Provincia",
+        "Cantón",
+        "Parroquia",
+        "Coordenadas UTM\n\nLatitud (m)     Longitud (m)    Zona       Banda\n                                 / Huso ",
+        "Unnamed: 6",
+        "Unnamed: 7",
+        "Unnamed: 8",
+        "Tipo de estación"
+      ],
+      "global_null_pct": 0.0,
+      "stations_inside_study_bbox": 0
+    },
+    {
+      "file_name": "inamhi-precipitacion-2019diciembre.csv",
+      "encoding": "latin-1",
+      "separator": ";",
+      "rows": 20588,
+      "columns": 18,
+      "column_names": [
+        "Estacion",
+        "NombreEstacion",
+        "longitud2",
+        "latitud2",
+        "altitud",
+        "anio",
+        "ene",
+        "feb",
+        "mar",
+        "abr"
+      ],
+      "global_null_pct": 7.87,
+      "stations_inside_study_bbox": 0
+    },
+    {
+      "file_name": "inamhi-temperaturamaxima-2019diciembre.csv",
+      "encoding": "latin-1",
+      "separator": ";",
+      "rows": 134,
+      "columns": 18,
+      "column_names": [
+        "Estacion",
+        "NombreEstacion",
+        "longitud2",
+        "latitud2",
+        "altitud",
+        "anio",
+        "ene",
+        "feb",
+        "mar",
+        "abr"
+      ],
+      "global_null_pct": 34.37,
+      "stations_inside_study_bbox": 0
+    },
+    {
+      "file_name": "inamhi-temperaturamedia-2019diciembre.csv",
+      "encoding": "latin-1",
+      "separator": ";",
+      "rows": 6498,
+      "columns": 18,
+      "column_names": [
+        "Estacion",
+        "NombreEstacion",
+        "longitud2",
+        "latitud2",
+        "altitud",
+        "anio",
+        "ene",
+        "feb",
+        "mar",
+        "abr"
+      ],
+      "global_null_pct": 8.77,
+      "stations_inside_study_bbox": 0
+    },
+    {
+      "file_name": "inamhi-temperaturaminima-2019diciembre.csv",
+      "encoding": "latin-1",
+      "separator": ";",
+      "rows": 134,
+      "columns": 31,
+      "column_names": [
+        "Estacion",
+        "NombreEstacion",
+        "longitud2",
+        "latitud2",
+        "altitud",
+        "codigo",
+        "anio",
+        "ene",
+        "d01",
+        "feb"
+      ],
+      "global_null_pct": 36.3,
+      "stations_inside_study_bbox": 0
+    }
+  ],
+  "geospatial_era5_audit": {
+    "copernicus_dem": [
+      {
+        "file_name": "Copernicus_DSM_COG_10_S02_00_W079_00_DEM.tif",
+        "crs": "EPSG:4326",
+        "width": 3600,
+        "height": 3600,
+        "bounds": [
+          -79.0001,
+          -1.9999,
+          -78.0001,
+          -0.9999
+        ],
+        "min_elevation_m": 684.9,
+        "max_elevation_m": 6262.51
+      },
+      {
+        "file_name": "Copernicus_DSM_COG_10_S03_00_W079_00_DEM.tif",
+        "crs": "EPSG:4326",
+        "width": 3600,
+        "height": 3600,
+        "bounds": [
+          -79.0001,
+          -2.9999,
+          -78.0001,
+          -1.9999
+        ],
+        "min_elevation_m": 308.0,
+        "max_elevation_m": 5310.01
+      }
+    ],
+    "era5_land": [],
+    "era5_land_error": "did not find a match in any of xarray's currently installed IO backends ['netcdf4', 'scipy']. Consider explicitly selecting one of the installed engines via the ``engine`` parameter, or installing additional IO dependencies, see:\nhttps://docs.xarray.dev/en/stable/getting-started-guide/installing.html\nhttps://docs.xarray.dev/en/stable/user-guide/io.html"
+  },
+  "generated_figures": [
+    "01_precipitacion_mensual_provincias.png",
+    "02_tendencia_temperatura_anual.png",
+    "03_matriz_correlacion_clima.png",
+    "04_gradiente_altitudinal_temperatura.png"
+  ]
+}

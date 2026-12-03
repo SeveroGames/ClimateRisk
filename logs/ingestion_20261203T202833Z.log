@@ -1,0 +1,10 @@
+2026-12-03 15:28:33,048 | INFO | Iniciando ingesta NASA POWER (20000101 -> 20251231) para 15 puntos...
+2026-12-03 15:28:33,072 | INFO | Verificando/descargando modelos digitales de elevación Copernicus DEM 30m...
+2026-12-03 15:28:33,072 | INFO | DEM ya existe localmente: Copernicus_DSM_COG_10_S02_00_W079_00_DEM.tif
+2026-12-03 15:28:33,072 | INFO | DEM ya existe localmente: Copernicus_DSM_COG_10_S03_00_W079_00_DEM.tif
+2026-12-03 15:28:34,852 | INFO | Enviando solicitud a Copernicus CDS (ERA5-Land)...
+2026-12-03 15:28:35,286 | ERROR | Error en solicitud Copernicus CDS: 403 Client Error: Forbidden for url: https://cds.climate.copernicus.eu/api/retrieve/v1/processes/reanalysis-era5-land/execution
+cost limits exceeded
+Your request is too large, please reduce your selection.
+2026-12-03 15:28:35,422 | INFO | Manifiesto SHA-256 generado con 24 archivos en: C:\Users\Andres\Desktop\ClimateRisk\data\raw\ingestion_manifest.json
+2026-12-03 15:28:35,422 | INFO | Fase 5 finalizada con éxito.

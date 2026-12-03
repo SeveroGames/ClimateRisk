@@ -1,0 +1,16 @@
+﻿station_code,station_name,station_type,province,canton,latitude,longitude,elevation_m,source,status_note
+M0029,QUEROCHACA (UTA),Meteorológica,Tungurahua,Cevallos,-1.3667,-78.6000,2865,INAMHI,Verificar serie en anuarios/datos abiertos
+M0126,BANOS,Meteorológica,Tungurahua,Baños de Agua Santa,-1.3964,-78.4236,1840,INAMHI,Verificar serie en anuarios/datos abiertos
+M0127,PATATE,Meteorológica,Tungurahua,Patate,-1.3125,-78.5083,2210,INAMHI,Verificar serie en anuarios/datos abiertos
+M0128,PILLARO,Meteorológica,Tungurahua,Santiago de Píllaro,-1.1736,-78.5417,2805,INAMHI,Verificar serie en anuarios/datos abiertos
+M0258,AMBATO-LA MAGDALENA,Meteorológica,Tungurahua,Ambato,-1.2569,-78.6250,2570,INAMHI,Verificar serie en anuarios/datos abiertos
+M0374,TISALEO,Meteorológica,Tungurahua,Tisaleo,-1.3514,-78.6694,3250,INAMHI,Verificar serie en anuarios/datos abiertos
+M0030,RIOBAMBA-ESPOCH,Meteorológica,Chimborazo,Riobamba,-1.6531,-78.6789,2790,INAMHI,Verificar serie en anuarios/datos abiertos
+M0131,ALAUSI,Meteorológica,Chimborazo,Alausí,-2.2014,-78.8472,2350,INAMHI,Verificar serie en anuarios/datos abiertos
+M0132,GUASLAN,Meteorológica,Chimborazo,Riobamba,-1.7333,-78.6167,2750,INAMHI,Verificar serie en anuarios/datos abiertos
+M0396,SAN JUAN-CHIMBORAZO,Meteorológica,Chimborazo,Riobamba,-1.6333,-78.7833,3220,INAMHI,Verificar serie en anuarios/datos abiertos
+M0402,PALMIRA,Meteorológica,Chimborazo,Guamote,-2.0833,-78.7333,3240,INAMHI,Verificar serie en anuarios/datos abiertos
+M0410,CUMANDA,Meteorológica,Chimborazo,Cumandá,-2.2050,-79.1350,310,INAMHI,Verificar serie en anuarios/datos abiertos
+H0791,RIO AMBATO EN PUENTE AGUILAN,Hidrológica,Tungurahua,Ambato,-1.2450,-78.6300,2540,INAMHI,Verificar serie en anuarios hidrológicos
+H0793,RIO PATATE AJ CUTUCHI,Hidrológica,Tungurahua,Patate,-1.3500,-78.5167,2150,INAMHI,Verificar serie en anuarios hidrológicos
+H0798,RIO CHAMBO AJ PASTAZA,Hidrológica,Chimborazo,Penipe,-1.5500,-78.4833,1980,INAMHI,Verificar serie en anuarios hidrológicos

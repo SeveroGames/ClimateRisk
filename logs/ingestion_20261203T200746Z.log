@@ -1,0 +1,7 @@
+2026-12-03 15:07:46,953 | INFO | Iniciando ingesta NASA POWER (20000101 -> 20251231) para 15 puntos...
+2026-12-03 15:08:41,405 | INFO | Verificando/descargando modelos digitales de elevación Copernicus DEM 30m...
+2026-12-03 15:09:08,640 | INFO | DEM descargado correctamente: Copernicus_DSM_COG_10_S02_00_W079_00_DEM.tif
+2026-12-03 15:09:23,787 | INFO | DEM descargado correctamente: Copernicus_DSM_COG_10_S03_00_W079_00_DEM.tif
+2026-12-03 15:09:23,791 | WARNING | No se detectó %USERPROFILE%\.cdsapirc. Se omite descarga automática de ERA5-Land.
+2026-12-03 15:09:24,156 | INFO | Manifiesto SHA-256 generado con 24 archivos en: C:\Users\Andres\Desktop\ClimateRisk\data\raw\ingestion_manifest.json
+2026-12-03 15:09:24,156 | INFO | Fase 5 finalizada con éxito.

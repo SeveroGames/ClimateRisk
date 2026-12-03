@@ -41,3 +41,6 @@ desktop.ini
 foreach ($sub in @("raw", "interim", "processed", "external")) {
     New-Item -ItemType File -Force -Path "data\$sub\.gitkeep" | Out-Null
 }
+!data/interim/eda_quality_summary.json
+
+!data/interim/eda_quality_summary.json
