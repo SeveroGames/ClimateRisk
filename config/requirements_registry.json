@@ -1,0 +1,368 @@
+{
+  "project_name": "ClimateRisk",
+  "phase_completed": "Fase 3 - Ingeniería de requisitos (ERS)",
+  "generated_at_utc": "2026-12-03T16:50:16.653645+00:00",
+  "standards_applied": [
+    "ISO/IEC 25010",
+    "ISO/IEC 27001",
+    "WCAG 2.2 AA",
+    "FAIR Principles"
+  ],
+  "functional_requirements": [
+    {
+      "req_id": "RF-01",
+      "module": "Datos / Ingesta",
+      "title": "Importación multiformato trazable con SHA-256",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-1",
+        "PI-2",
+        "PI-3"
+      ],
+      "target_dashboards": [
+        "Dashboard 9"
+      ]
+    },
+    {
+      "req_id": "RF-02",
+      "module": "Datos / Calidad",
+      "title": "Validación estructural y de rangos físicos",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-1",
+        "PI-2",
+        "PI-4"
+      ],
+      "target_dashboards": [
+        "Dashboard 9"
+      ]
+    },
+    {
+      "req_id": "RF-03",
+      "module": "Datos / Ingesta",
+      "title": "Actualización incremental idempotente sin sobrescribir raw",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-1",
+        "PI-2"
+      ],
+      "target_dashboards": [
+        "Dashboard 9"
+      ]
+    },
+    {
+      "req_id": "RF-04",
+      "module": "Meteorología",
+      "title": "Consulta filtrada de series climáticas",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-1",
+        "PI-2"
+      ],
+      "target_dashboards": [
+        "Dashboard 1",
+        "Dashboard 2"
+      ]
+    },
+    {
+      "req_id": "RF-05",
+      "module": "Meteorología",
+      "title": "Agregación temporal dinámica con indicador de completitud",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-1",
+        "PI-2"
+      ],
+      "target_dashboards": [
+        "Dashboard 1",
+        "Dashboard 2"
+      ]
+    },
+    {
+      "req_id": "RF-06",
+      "module": "Hidrología",
+      "title": "Consulta de niveles de ríos y caudales",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-3"
+      ],
+      "target_dashboards": [
+        "Dashboard 3"
+      ]
+    },
+    {
+      "req_id": "RF-07",
+      "module": "Hidrología",
+      "title": "Análisis conjunto lluvia-caudal",
+      "priority": "Should",
+      "linked_pis": [
+        "PI-3"
+      ],
+      "target_dashboards": [
+        "Dashboard 3"
+      ]
+    },
+    {
+      "req_id": "RF-08",
+      "module": "GIS",
+      "title": "Visualización de capas vectoriales y raster",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-5"
+      ],
+      "target_dashboards": [
+        "Dashboard 4",
+        "Dashboard 6"
+      ]
+    },
+    {
+      "req_id": "RF-09",
+      "module": "GIS",
+      "title": "Interpolación espacial IDW con reporte de incertidumbre",
+      "priority": "Should",
+      "linked_pis": [
+        "PI-1",
+        "PI-5"
+      ],
+      "target_dashboards": [
+        "Dashboard 4"
+      ]
+    },
+    {
+      "req_id": "RF-10",
+      "module": "Analítica",
+      "title": "Cálculo de anomalías y SPI multiescala",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-1",
+        "PI-2",
+        "PI-4"
+      ],
+      "target_dashboards": [
+        "Dashboard 2",
+        "Dashboard 5"
+      ]
+    },
+    {
+      "req_id": "RF-11",
+      "module": "Analítica",
+      "title": "Detección de eventos extremos y anomalías (P95/P99, Isolation Forest)",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-4",
+        "PI-6"
+      ],
+      "target_dashboards": [
+        "Dashboard 5"
+      ]
+    },
+    {
+      "req_id": "RF-12",
+      "module": "Machine Learning",
+      "title": "Ejecución y consulta de predicciones y susceptibilidad",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-5",
+        "PI-6"
+      ],
+      "target_dashboards": [
+        "Dashboard 6",
+        "Dashboard 7"
+      ]
+    },
+    {
+      "req_id": "RF-13",
+      "module": "Machine Learning",
+      "title": "Auditoría de versiones, métricas e interpretabilidad ML",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-6"
+      ],
+      "target_dashboards": [
+        "Dashboard 7"
+      ]
+    },
+    {
+      "req_id": "RF-14",
+      "module": "Dashboard",
+      "title": "Sincronización de filtros globales y control de compatibilidad",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-1",
+        "PI-2",
+        "PI-3",
+        "PI-4",
+        "PI-5"
+      ],
+      "target_dashboards": [
+        "Dashboard 1..9"
+      ]
+    },
+    {
+      "req_id": "RF-15",
+      "module": "Reportes",
+      "title": "Exportación reproducible en CSV, XLSX y PDF",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-1",
+        "PI-2",
+        "PI-3"
+      ],
+      "target_dashboards": [
+        "Dashboard 8"
+      ]
+    },
+    {
+      "req_id": "RF-16",
+      "module": "Administración",
+      "title": "Gestión de usuarios y control de acceso basado en roles (RBAC)",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-6"
+      ],
+      "target_dashboards": [
+        "Dashboard 9"
+      ]
+    },
+    {
+      "req_id": "RF-17",
+      "module": "Auditoría",
+      "title": "Bitácora inmutable de operaciones ETL y entrenamientos",
+      "priority": "Must",
+      "linked_pis": [
+        "PI-6"
+      ],
+      "target_dashboards": [
+        "Dashboard 9"
+      ]
+    }
+  ],
+  "non_functional_requirements": [
+    {
+      "req_id": "RNF-01",
+      "standard": "ISO/IEC 25010",
+      "category": "Eficiencia de desempeño",
+      "metric": "Latencia P95 endpoints REST",
+      "threshold": "< 800 ms"
+    },
+    {
+      "req_id": "RNF-02",
+      "standard": "ISO/IEC 25010",
+      "category": "Eficiencia de desempeño",
+      "metric": "Carga inicial Dashboard y capas MapLibre",
+      "threshold": "< 2.5 s"
+    },
+    {
+      "req_id": "RNF-03",
+      "standard": "ISO/IEC 25010",
+      "category": "Fiabilidad",
+      "metric": "Disponibilidad operativa",
+      "threshold": ">= 99.0%"
+    },
+    {
+      "req_id": "RNF-04",
+      "standard": "ISO/IEC 25010",
+      "category": "Fiabilidad",
+      "metric": "Recuperabilidad PostGIS",
+      "threshold": "RPO <= 24h, RTO <= 1h"
+    },
+    {
+      "req_id": "RNF-05",
+      "standard": "ISO/IEC 25010",
+      "category": "Mantenibilidad",
+      "metric": "Cobertura pruebas unitarias/integración",
+      "threshold": ">= 75%"
+    },
+    {
+      "req_id": "RNF-06",
+      "standard": "ISO/IEC 25010",
+      "category": "Portabilidad",
+      "metric": "Despliegue reproducible Docker",
+      "threshold": "100% automatizado"
+    },
+    {
+      "req_id": "RNF-07",
+      "standard": "ISO/IEC 27001",
+      "category": "Control de acceso",
+      "metric": "Autenticación JWT + Argon2id/bcrypt",
+      "threshold": "TTL <= 30 min"
+    },
+    {
+      "req_id": "RNF-08",
+      "standard": "ISO/IEC 27001",
+      "category": "Criptografía",
+      "metric": "Tráfico cifrado HTTPS",
+      "threshold": "TLS 1.2+ obligatorio"
+    },
+    {
+      "req_id": "RNF-09",
+      "standard": "ISO/IEC 27001",
+      "category": "Seguridad aplicación",
+      "metric": "Consultas parametrizadas y sanitización",
+      "threshold": "0 vulnerabilidades críticas"
+    },
+    {
+      "req_id": "RNF-10",
+      "standard": "ISO/IEC 27001",
+      "category": "Gestión de secretos",
+      "metric": "Secretos fuera del repositorio",
+      "threshold": "0 credenciales expuestas"
+    },
+    {
+      "req_id": "RNF-11",
+      "standard": "WCAG 2.2 AA",
+      "category": "Perceptible",
+      "metric": "Relación de contraste visual",
+      "threshold": ">= 4.5:1 texto normal"
+    },
+    {
+      "req_id": "RNF-12",
+      "standard": "WCAG 2.2 AA",
+      "category": "Operable",
+      "metric": "Navegación integral por teclado",
+      "threshold": "100% controles accesibles"
+    },
+    {
+      "req_id": "RNF-13",
+      "standard": "WCAG 2.2 AA",
+      "category": "Comprensible",
+      "metric": "Etiquetado ARIA en gráficos y mapas",
+      "threshold": "Lighthouse >= 90"
+    },
+    {
+      "req_id": "RNF-14",
+      "standard": "FAIR",
+      "category": "Findable",
+      "metric": "Identificadores persistentes y metadatos",
+      "threshold": "100% entidades indexadas"
+    },
+    {
+      "req_id": "RNF-15",
+      "standard": "FAIR",
+      "category": "Accessible",
+      "metric": "Recuperación vía protocolos abiertos REST",
+      "threshold": "OpenAPI 3.x documentado"
+    },
+    {
+      "req_id": "RNF-16",
+      "standard": "FAIR",
+      "category": "Interoperable",
+      "metric": "Estándares ISO 8601, SI y EPSG:4326/32717",
+      "threshold": "100% cumplimiento esquema"
+    },
+    {
+      "req_id": "RNF-17",
+      "standard": "FAIR",
+      "category": "Reusable",
+      "metric": "Trazabilidad de procedencia (SHA-256 + ETL)",
+      "threshold": "100% registros auditables"
+    }
+  ],
+  "coverage_summary": {
+    "total_rf": 17,
+    "must_have_rf": 15,
+    "should_have_rf": 2,
+    "total_rnf": 17,
+    "research_questions_covered": 6
+  }
+}
