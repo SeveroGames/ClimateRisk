@@ -17,7 +17,9 @@ ecmwf-datastores-client==0.6.0
 et_xmlfile==2.0.0
 executing==2.3.0
 fonttools==4.69.1
+formulaic==1.2.2
 idna==3.20
+interface_meta==2.0.1
 ipykernel==7.4.0
 ipython==9.19.1
 ipython_pygments_lexers==1.2.0
@@ -28,6 +30,7 @@ kiwisolver==1.5.1
 matplotlib==3.11.2
 matplotlib-inline==0.2.2
 multiurl==0.3.10
+narwhals==2.30.0
 nest-asyncio2==1.7.4
 netCDF4==1.7.5.1.post1
 numpy==2.5.5
@@ -35,6 +38,7 @@ openpyxl==3.1.5
 packaging==26.4
 pandas==3.1.2
 parso==0.8.7
+patsy==1.0.3
 pillow==13.0.0
 platformdirs==4.14.9
 prompt_toolkit==3.0.53
@@ -58,6 +62,7 @@ scipy==1.18.1
 seaborn==0.13.2
 SQLAlchemy==2.1.9
 stack-data==0.6.3
+statsmodels==0.15.0
 tornado==6.6.2
 tqdm==4.70.1
 traitlets==5.16.1
@@ -66,4 +71,5 @@ typing_extensions==4.16.0
 tzdata==2026.6
 urllib3==2.8.0
 wcwidth==0.9.6
+wrapt==2.5.2
 xarray==2026.12.0
