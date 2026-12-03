@@ -1,0 +1,43 @@
+@'
+# Entornos virtuales y Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Datos crudos e intermedios pesados (se gestionan por catálogo y hashes)
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# Archivos geoespaciales pesados
+*.tif
+*.tiff
+*.nc
+*.grib
+*.gpkg
+*.shp
+*.shx
+*.dbf
+
+# IDEs y sistema Windows
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+'@ | Set-Content -Path ".gitignore" -Encoding utf8
+
+foreach ($sub in @("raw", "interim", "processed", "external")) {
+    New-Item -ItemType File -Force -Path "data\$sub\.gitkeep" | Out-Null
+}

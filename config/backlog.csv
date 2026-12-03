@@ -1,0 +1,19 @@
+﻿item_id,sprint,phase,milestone,epic,title,priority,story_points,acceptance_criteria
+CR-001,Sprint 1,Fase 1,v0.1.0,Investigación,"Definir planteamiento del problema, preguntas y objetivos",Alta,3,Documentos aprobados en docs/01_investigacion y referencias.bib validado.
+CR-002,Sprint 1,Fase 2,v0.1.0,Planificación,"Establecer alcance, EDT, cronograma de 32 semanas y matriz de riesgos",Alta,3,Documentos en docs/02_planificacion y backlog.csv generados.
+CR-003,Sprint 1,Fase 3,v0.1.0,Requisitos,Redactar Especificación de Requisitos de Software (ERS) e Historias de Usuario,Alta,5,"ERS con métricas ISO/IEC 25010, 27001, WCAG 2.2, FAIR y matriz de trazabilidad."
+CR-004,Sprint 1,Fase 4,v0.1.0,Ingeniería de Datos,Construir catálogo verificable de fuentes y diccionario de variables,Alta,5,Inventario real de estaciones en Tungurahua/Chimborazo y licencias documentadas.
+CR-005,Sprint 2,Fase 5,v0.1.0,Ingeniería de Datos,Desarrollar conectores de descarga automatizada con hash SHA-256,Alta,8,"Scripts ejecutables para INAMHI, NASA POWER, ERA5, DEM y WorldCover con logs."
+CR-006,Sprint 2,Fase 6,v0.1.0,Calidad de Datos,Ejecutar Análisis Exploratorio de Datos (EDA) e informe de completitud,Alta,8,"Notebooks EDA reproduciendo estadísticas, vacíos y decisión de cobertura temporal."
+CR-007,Sprint 3,Fase 7,v0.2.0,Data Warehouse,Implementar esquema dimensional en PostgreSQL + PostGIS y pipelines ETL,Alta,13,"Tablas dim_* y fact_* creadas, índices espaciales activos y carga trazable."
+CR-008,Sprint 4,Fase 8,v0.2.0,Analítica,"Calcular indicadores climatológicos (SPI, anomalías) e hidrológicos",Alta,8,Indicadores validados por estación y cuenca almacenados para consulta.
+CR-009,Sprint 4,Fase 9,v0.2.0,GIS,"Procesar DEM (pendiente, orientación, flujo), interpolación IDW y capas vectoriales",Alta,8,Capas raster y vectoriales homologadas en EPSG:4326 y EPSG:32717 en PostGIS.
+CR-010,Sprint 5,Fase 10,v0.3.0,Machine Learning,Entrenar y validar Modelos A y B (Predicción de lluvia y Detección de anomalías),Alta,8,Partición cronológica estricta y experimentos registrados en MLflow.
+CR-011,Sprint 5,Fase 10,v0.3.0,Machine Learning,Desarrollar Modelos C y D (Susceptibilidad a deslizamientos e inundaciones),Alta,13,"Validación espacial aplicada; si faltan inventarios, implementar índice multicriterio."
+CR-012,Sprint 6,Fase 11,v0.4.0,Arquitectura,"Elaborar diagramas UML, modelo ER y registros de decisión (ADR)",Media,5,"Diagramas de contexto, componentes, secuencia, despliegue y DER documentados."
+CR-013,Sprint 6,Fase 12,v0.4.0,Backend,"Implementar API REST en FastAPI con JWT, Pydantic y endpoints analíticos/GIS",Alta,13,"OpenAPI (/docs) operativo, consultas PostGIS paginadas y pruebas unitarias."
+CR-014,Sprint 7,Fase 13,v0.5.0,Frontend,Construir arquitectura base en React + TypeScript con filtros globales y temas,Alta,8,"Navegación lateral, autenticación, filtros sincronizados y diseño responsive."
+CR-015,Sprint 7,Fase 14,v0.5.0,Dashboard,Implementar los 9 módulos de visualización con Apache ECharts y MapLibre,Alta,13,Los 9 dashboards funcionales consumiendo la API real y exportando reportes.
+CR-016,Sprint 8,Fase 15,v1.0.0,Calidad QA,"Ejecutar pruebas funcionales, integración, rendimiento y seguridad",Alta,8,"Pytest, Vitest y Playwright aprobados; reporte de rendimiento y cumplimiento ERS."
+CR-017,Sprint 8,Fase 16,v1.0.0,Despliegue,"Dockerizar servicios, configurar CI/CD en GitHub Actions y desplegar en la nube",Alta,8,Plataforma accesible vía HTTPS con backups y variables de entorno separadas.
+CR-018,Sprint 8,Fase 17,v1.0.0,Documentación,Publicar manuales técnico/usuario y documentación científica reproducible,Alta,5,"Repositorio público completo con licencia, README detallado y guías."

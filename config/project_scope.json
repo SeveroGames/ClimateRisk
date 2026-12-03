@@ -1,0 +1,67 @@
+{
+  "project_name": "ClimateRisk",
+  "version": "0.1.0-phase1",
+  "generated_at_utc": "2026-12-03T16:15:38.720920+00:00",
+  "temporal_window": {
+    "start_date": "2000-01-01",
+    "end_date": "2025-12-31",
+    "note": "Sujeto a auditoría de disponibilidad real en Fase 4 y Fase 6."
+  },
+  "provinces": [
+    {
+      "name": "Tungurahua",
+      "dpa_code": "18",
+      "cantons": [
+        "Ambato",
+        "Baños de Agua Santa",
+        "Cevallos",
+        "Mocha",
+        "Patate",
+        "Quero",
+        "San Pedro de Pelileo",
+        "Santiago de Píllaro",
+        "Tisaleo"
+      ]
+    },
+    {
+      "name": "Chimborazo",
+      "dpa_code": "06",
+      "cantons": [
+        "Riobamba",
+        "Alausí",
+        "Colta",
+        "Cumandá",
+        "Chambo",
+        "Chunchi",
+        "Guamote",
+        "Guano",
+        "Pallatanga",
+        "Penipe"
+      ]
+    }
+  ],
+  "study_area_bbox": {
+    "min_lon": -79.25,
+    "min_lat": -2.55,
+    "max_lon": -78.0,
+    "max_lat": -0.95,
+    "buffer_km": 15.0,
+    "crs": "EPSG:4326"
+  },
+  "research_questions": {
+    "PI-1": "Evolución histórica de la precipitación en Tungurahua y Chimborazo.",
+    "PI-2": "Variaciones y tendencias de temperatura media, máxima y mínima.",
+    "PI-3": "Relación estadística y temporal entre precipitación y variables hidrológicas.",
+    "PI-4": "Patrones temporales e indicadores en eventos climáticos extremos (SPI, máximos).",
+    "PI-5": "Factores geográficos e hidrológicos asociados a susceptibilidad territorial.",
+    "PI-6": "Desempeño comparativo de modelos ML bajo validación temporal y espacial."
+  },
+  "target_sources": [
+    "INAMHI",
+    "NASA_POWER",
+    "COPERNICUS_ERA5",
+    "COPERNICUS_DEM",
+    "ESA_WORLDCOVER",
+    "INAMHI_GIS_AND_EVENT_INVENTORIES"
+  ]
+}

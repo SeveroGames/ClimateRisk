@@ -1,0 +1,40 @@
+{
+  "project_name": "ClimateRisk",
+  "phase_completed": "Fase 2 - Alcance, planificación y metodología",
+  "generated_at_utc": "2026-12-03T16:34:55.997236+00:00",
+  "methodology": "Scrum incremental (8 Sprints x 4 semanas = 32 semanas) + CRISP-DM",
+  "total_backlog_items": 18,
+  "total_story_points": 142,
+  "milestones": [
+    {
+      "tag": "v0.1.0",
+      "name": "Data Foundation",
+      "target_sprint": "Sprint 2"
+    },
+    {
+      "tag": "v0.2.0",
+      "name": "Data Warehouse & GIS Core",
+      "target_sprint": "Sprint 4"
+    },
+    {
+      "tag": "v0.3.0",
+      "name": "ML Models Validated",
+      "target_sprint": "Sprint 5"
+    },
+    {
+      "tag": "v0.4.0",
+      "name": "Backend API & Auth",
+      "target_sprint": "Sprint 6"
+    },
+    {
+      "tag": "v0.5.0",
+      "name": "Interactive Dashboard",
+      "target_sprint": "Sprint 7"
+    },
+    {
+      "tag": "v1.0.0",
+      "name": "Production Release",
+      "target_sprint": "Sprint 8"
+    }
+  ]
+}

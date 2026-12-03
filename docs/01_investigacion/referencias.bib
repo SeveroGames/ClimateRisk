@@ -1,0 +1,115 @@
+@'
+# Fase 1.3 – Marco de Antecedentes y Revisión Bibliográfica
+
+## 1. Síntesis del Estado del Arte por Eje Temático
+
+| Eje Temático | Enfoque Metodológico Aplicado a ClimateRisk | Referencias Clave |
+| :--- | :--- | :--- |
+| **Climate Data Analytics & Reanalysis** | Fusión y validación cruzada de estaciones terrestres (INAMHI) con reanálisis grillados (ERA5 / NASA POWER) para superar la escasez de estaciones en alta montaña andina. | Hersbach et al. (2020); Sparks (2018) |
+| **Environmental Monitoring & SPI** | Cálculo del Índice de Precipitación Estandarizado (SPI) a múltiples escalas temporales (1, 3, 6, 12 meses) para caracterizar déficits hídricos y excesos pluviométricos. | McKee et al. (1993); WMO (2012) |
+| **Hydrological Data Analysis** | Modelado empírico y estadístico de la relación precipitación-escorrentía y análisis de caudales máximos en cuencas andinas de respuesta rápida. | Buytaert et al. (2006); Viviroli et al. (2007) |
+| **Geospatial Machine Learning** | Uso de algoritmos basados en árboles de decisión (Random Forest, XGBoost) con validación cruzada espacial (*Spatial CV*) para evitar autocorrelación espacial optimista. | Meyer et al. (2018); Roberts et al. (2017) |
+| **Rainfall Forecasting & Anomaly Detection** | Predicción de series temporales hidrometeorológicas con partición cronológica estricta y detección no supervisada de extremos mediante Isolation Forest. | Liu et al. (2008); Tyralis et al. (2019) |
+| **Landslide Susceptibility Mapping** | Integración de factores condicionantes (pendiente, elevación, curvatura, cobertura WorldCover) y desencadenantes (precipitación antecedente) contrastados con inventarios históricos. | Reichenbach et al. (2018); Merghadi et al. (2020) |
+| **Flood Susceptibility Mapping** | Evaluación morfométrica (distancia a red hídrica, acumulación de flujo, TWI) combinada con registros históricos de inundación y aprendizaje supervisado. | Tehrany et al. (2014); Mosavi et al. (2018) |
+| **Spatial Data Infrastructure (SDI) & FAIR** | Estandarización de metadatos geoespaciales, trazabilidad ETL y publicación interoperable siguiendo principios FAIR (Findable, Accessible, Interoperable, Reusable). | Wilkinson et al. (2016); OGC Standards |
+
+## 2. Brecha Identificada en el Contexto Local
+Si bien existen estudios aislados sobre variabilidad climática en los Andes ecuatorianos o mapas estáticos de susceptibilidad a nivel nacional, carecen de una plataforma abierta y reproducible que integre en un mismo flujo: (a) auditoría automatizada de calidad de datos, (b) almacenamiento relacional-espacial en PostGIS, (c) modelos ML validados espacial y temporalmente, y (d) visualización interactiva orientada al análisis técnico.
+'@ | Set-Content -Path "docs\01_investigacion\03_marco_antecedentes_bibliografia.md" -Encoding utf8
+
+@'
+@article{hersbach2020era5,
+  title={The ERA5 global reanalysis},
+  author={Hersbach, Hans and Bell, Bill and Berrisford, Paul and Hirahara, Shoji and Hor{\'a}nyi, Andr{\'a}s and Mu{\~n}oz-Sabater, Joaqu{\'\i}n and Nicolas, Julien and Peubey, Carole and Radu, Raluca and Schepers, Dinand and others},
+  journal={Quarterly Journal of the Royal Meteorological Society},
+  volume={146},
+  number={730},
+  pages={1999--2049},
+  year={2020},
+  doi={10.1002/qj.3803}
+}
+
+@article{buytaert2006human,
+  title={Human impact on the hydrology of the Andean p{\'a}ramos},
+  author={Buytaert, Wouter and C{\'e}lleri, Rolando and De Bi{\`e}vre, Bert and Cisneros, Felipe and Wyseure, Guido and Deckers, Jozef and Hofstede, Robert},
+  journal={Earth-Science Reviews},
+  volume={79},
+  number={1-2},
+  pages={53--72},
+  year={2006},
+  doi={10.1016/j.earscirev.2006.06.002}
+}
+
+@inproceedings{mckee1993relationship,
+  title={The relationship of drought frequency and duration to time scales},
+  author={McKee, Thomas B and Doesken, Nolan J and Kleist, John},
+  booktitle={Proceedings of the 8th Conference on Applied Climatology},
+  volume={17},
+  number={22},
+  pages={179--183},
+  year={1993}
+}
+
+@article{roberts2017cross,
+  title={Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure},
+  author={Roberts, David R and Bahn, Volker and Ciuti, Simone and Boyce, Mark S and Elith, Jane and Guillera-Arroita, Gurutzeta and Hauenstein, Severin and Lahoz-Monfort, Jos{\'e} J and Schr{\"o}der, Boris and Thuiller, Wilfried and others},
+  journal={Ecography},
+  volume={40},
+  number={8},
+  pages={913--929},
+  year={2017},
+  doi={10.1111/ecog.02881}
+}
+
+@article{reichenbach2018review,
+  title={A review of statistically-based landslide susceptibility models},
+  author={Reichenbach, Paola and Rossi, Mauro and Malamud, Bruce D and Mihir, Monika and Guzzetti, Fausto},
+  journal={Earth-Science Reviews},
+  volume={180},
+  pages={60--91},
+  year={2018},
+  doi={10.1016/j.earscirev.2018.03.001}
+}
+
+@article{merghadi2020machine,
+  title={Machine learning methods for landslide susceptibility studies: A comparative overview of algorithm performance},
+  author={Merghadi, Abdelaziz and Yunus, Ali P and Dou, Jie and Whiteley, Jim and ThaiPham, Binh and Bui, Dieu Tien and Avtar, Ram and Abderrahmane, Bougherara},
+  journal={Earth-Science Reviews},
+  volume={207},
+  pages={103225},
+  year={2020},
+  doi={10.1016/j.earscirev.2020.103225}
+}
+
+@article{mosavi2018flood,
+  title={Flood prediction using machine learning models: Literature review},
+  author={Mosavi, Amir and Ozturk, Pinar and Chau, Kwok-wing},
+  journal={Water},
+  volume={10},
+  number={11},
+  pages={1536},
+  year={2018},
+  doi={10.3390/w10111536}
+}
+
+@inproceedings{liu2008isolation,
+  title={Isolation forest},
+  author={Liu, Fei Tony and Ting, Kai Ming and Zhou, Zhi-Hua},
+  booktitle={2008 Eighth IEEE International Conference on Data Mining},
+  pages={413--422},
+  year={2008},
+  doi={10.1109/ICDM.2008.17}
+}
+
+@article{wilkinson2016fair,
+  title={The FAIR Guiding Principles for scientific data management and stewardship},
+  author={Wilkinson, Mark D and Dumontier, Michel and Aalbersberg, IJsbrand Jan and Appleton, Gabrielle and Axton, Myles and Baak, Arie and Blomberg, Niklas and Boiten, Jan-Willem and da Silva Santos, Luiz Bonino and Bourne, Philip E and others},
+  journal={Scientific Data},
+  volume={3},
+  number={1},
+  pages={1--9},
+  year={2016},
+  doi={10.1038/sdata.2016.18}
+}
+'@ | Set-Content -Path "docs\01_investigacion\referencias.bib" -Encoding utf8
