@@ -46,7 +46,13 @@ La plataforma web integra **9 dashboards especializados** alimentados por teleme
 ## 🚀 Ejecución Local
 
 ### 1. Backend (FastAPI)
-```powershell
+
 cd backend
 ..\venv\Scripts\Activate.ps1
 uvicorn app.main:app --reload --port 8000
+
+### 2. Frontend (React + Vite)
+
+cd frontend
+npm install
+npm run dev
